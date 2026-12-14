@@ -1,0 +1,23 @@
+.resume-header {
+  display: flex;
+  justify-content: space-between; /* Pushes text to left, photo to right */
+}
+
+.profile-photo {
+  height: 160px;
+  width: 160px;
+  border-radius: 20%;
+  object-fit: cover;
+}
+
+.h1-header-text {
+  color: blue;
+}
+
+.h3-header-text {
+  color: darkblue;
+}
+
+.h4-header-text {
+  color: rgb(82, 3, 156);
+}
